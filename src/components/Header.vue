@@ -18,7 +18,7 @@ export default {
 </script>
 
 <template>
-  <header class="fixed top-0 left-0 right-0">
+  <header class="relative top-0 left-0 right-0 z-100 transition-all ease-in-out duration-300 bg-transparent">
     <nav class="container mx-auto px-4 py-4 select-none uppercase tracking-widest">
       <!-- Desktop Menu (lg and above) -->
       <div class="hidden lg:flex items-center justify-center text-sl">
@@ -84,9 +84,3 @@ export default {
     </nav>
   </header>
 </template>
-
-<style scoped>
-header {
-  transition: all 0.3s ease-in-out;
-}
-</style>

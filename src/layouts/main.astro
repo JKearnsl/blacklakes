@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
-import NavBar from '../components/NavBar.vue';
+import Header from '../components/Header.vue';
+import Footer from '../components/Footer.vue';
 
 const { title } = Astro.props;
 ---
@@ -13,8 +14,8 @@ const { title } = Astro.props;
 		<title>{title} | ЧЕРНЫЕ ОЗЕРА</title>
 	</head>
 	<body>
-        <NavBar client:load />
-        <main><slot /></main>
-
+        <Header client:load />
+        <main class="relative z-10 min-h-[100vh]"><slot /></main>
+        <Footer client:load />
 	</body>
 </html>
