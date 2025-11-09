@@ -22,13 +22,13 @@ export default {
     <nav class="container mx-auto px-4 py-4 select-none uppercase tracking-widest">
       <!-- Desktop Menu (lg and above) -->
       <div class="hidden lg:flex items-center justify-center text-sl">
-        <a href="/" class="mx-4">Home</a>
-        <a href="/merch" class="mx-4">Merch</a>
+        <a href="/" class="mx-4 hover:text-red-500">Home</a>
+        <a href="/merch" class="mx-4 hover:text-red-500">Merch</a>
         <a href="/" class=" text-lg font-bold mx-4">
-          <img src="/logo.svg" alt="ЧЕРНЫЕ ОЗЕРА" width="100" height="100" />
+          <img src="/logo.svg" alt="ЧЕРНЫЕ ОЗЕРА" width="100" height="100"/>
         </a>
-        <a href="/music" class="mx-4">Music</a>
-        <a href="/contact" class="mx-4">Contact</a>
+        <a href="/music" class="mx-4 hover:text-red-500">Music</a>
+        <a href="/contact" class="mx-4 hover:text-red-500">Contact</a>
       </div>
 
       <!-- Tablet Menu (sm to lg) -->
@@ -37,10 +37,10 @@ export default {
           <img src="/logo.svg" alt="ЧЕРНЫЕ ОЗЕРА" width="100" height="100" />
         </a>
         <div class="flex">
-          <a href="/" class="mx-4">Home</a>
-          <a href="/merch" class="mx-4">Merch</a>
-          <a href="/music" class="mx-4">Music</a>
-          <a href="/contact" class="mx-4">Contact</a>
+          <a href="/" class="mx-4 hover:text-red-500">Home</a>
+          <a href="/merch" class="mx-4 hover:text-red-500">Merch</a>
+          <a href="/music" class="mx-4 hover:text-red-500">Music</a>
+          <a href="/contact" class="mx-4 hover:text-red-500">Contact</a>
         </div>
       </div>
 

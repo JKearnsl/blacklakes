@@ -1,9 +1,10 @@
 ---
 import '../styles/global.css';
 import Header from '../components/Header.vue';
-import Footer from '../components/Footer.vue';
+import Footer from '../components/Footer.astro';
+import HomePoster from '@/components/images/home-poster.webp';
 
-const { title } = Astro.props;
+const { title, description = 'Music group' } = Astro.props;
 ---
 
 <html lang="ru">
@@ -11,11 +12,19 @@ const { title } = Astro.props;
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta property="og:title" content="Black Lakes" />
+        <meta property="og:description" content="Russian atmospheric / depressive dark metal horde since 2008" />
+        <meta property="og:image" content="https://blacklakes.ru/og-image.webp" />
+        <meta property="og:type" content="website" />
+        <meta name="theme-color" content="#111113" />
+        <link rel="preload" as="image" href={HomePoster.src} type="image/webp" />
+        <link rel="canonical" href={Astro.url.href} />
+        <meta name="description" content={description} />
 		<title>{title} | ЧЕРНЫЕ ОЗЕРА</title>
 	</head>
 	<body>
         <Header client:load />
         <main class="relative z-10 min-h-[100vh]"><slot /></main>
-        <Footer client:load />
+        <Footer />
 	</body>
 </html>

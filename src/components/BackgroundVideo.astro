@@ -1,0 +1,17 @@
+---
+const { srcWebm, srcMp4, poster, alt = "video", class: className = "" } = Astro.props;
+---
+<figure class={className}>
+    <video
+        class={className}
+        autoplay
+        muted
+        loop
+        playsinline
+        poster={poster}
+    >
+        {srcWebm && <source src={srcWebm} type="video/webm" />}
+        {srcMp4 && <source src={srcMp4} type="video/mp4" />}
+    </video>
+    <figcaption>{alt}</figcaption>
+</figure>

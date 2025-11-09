@@ -1,24 +1,27 @@
 ---
 import Layout from '../layouts/main.astro';
+import homePoster from '@/components/images/home-poster.webp';
+import homeVideo from '/home-background.webm';
+import homeVideoSpare from '/home-background.mp4';
+import BackgroundVideo from '@/components/BackgroundVideo.astro';
 ---
 
 <Layout title="Home">
-    <!-- Контейнер для изображения, который начинается сразу под хедером -->
-    <div class="relative h-[66.67vh] -mt-[1px]"> <!-- -mt-[1px] для точного прилегания к хедеру -->
-        <img
-                src="https://images.squarespace-cdn.com/content/v1/5b15592670e80289b785d573/1628194515658-7VL5CYOG2TBF9PXRKP6A/IMG_0611+%281%29.JPG?format=2500w"
-                alt="BG IMG"
-                class="w-full h-full object-cover"
+    <div class="relative h-[66.67vh] -mt-[1px]">
+        <BackgroundVideo
+            srcWebm={homeVideo}
+            srcMp4={homeVideoSpare}
+            poster={homePoster.src}
+            alt="Отрывок рукою нежною (Official Video) 2025 из репетиции группы ЧЁРНЫЕ ОЗЁРА в студии SheinAudio"
+            class="absolute inset-0 w-full h-full object-cover bg-black"
         />
-        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="absolute inset-0 bg-white/10"></div>
     </div>
 
-    <!-- Контентная часть -->
-    <div class="relative z-20"> <!-- Замените #your-bg-color на нужный цвет фона -->
-        <!-- Ваш контент здесь -->
+    <div class="relative z-20">
         <div class="container mx-auto p-8">
             <h1 class="text-4xl font-bold mb-4">Добро пожаловать</h1>
-            <p>Ваш контент здесь...</p>
+            <p>контент...</p>
         </div>
     </div>
 </Layout>
